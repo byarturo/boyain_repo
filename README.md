@@ -1,13 +1,20 @@
-MESSAGE:
+My sincere thanks for demanding us to learn GIT & Github, Dr. Boyain.
 
-My sincere thanks, Dr. Boyain. I finally did it!
-Thank you for your waiting. 
-This knowledge will help me during the whole Software program at the University,
-Thank you!
+UPDATE 2 > USE CASES
 
-IMPORTANT
+Important details > I wrote what actors and stakeholders want from the system.
 
-I manually draw my use-case diagram in a piece of paper that I scanned. I wonder if my drawing
-will be displayed as well as the rest of the content hiding in my file: propuesta.md
+Example1
+actor (clear order)
 
+Example2
+Chef (Clear orders)
 
+example3
+Customer (Correct food, fast&quality service)
+
+Parts of Unified proccess:
+1. Inception
+2. Elaboration
+3. Construction
+4. Transition
